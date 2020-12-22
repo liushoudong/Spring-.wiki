@@ -1,0 +1,9 @@
+远程调用（Remoting）
+Java消息服务（JMS）
+Java连接架构（JCA）
+Java管理扩展（JMX）
+Java邮件客户端（Email）
+本地任务（Tasks）
+本地调度（Scheduling）
+缓存抽象（Caching）
+Spring测试（Testing）
