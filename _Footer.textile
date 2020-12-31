@@ -16,5 +16,6 @@ Spring实现了哪些编程模型？
 面向切面编程
 
 
+重新认识IoC
 
 什么是Spring Framework？
